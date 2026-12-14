@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 144" fill="none">
+  <defs>
+    <linearGradient id="face" x2=".9" y2="1">
+      <stop stop-color="#fafaff"/><stop offset="1" stop-color="#e1deff"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#d9d5ff"/><stop offset=".48" stop-color="#b4a6ff"/>
+      <stop offset=".52" stop-color="#a596ff"/><stop offset="1" stop-color="#c1b8ff"/>
+    </linearGradient>
+    <g id="plate" stroke="#a594f6" stroke-linejoin="round">
+      <path d="M48 44v8q0 4 6 7l42 22q8 4 16 0l42-22q6-3 6-7v-8" fill="url(#side)"/>
+      <path d="m54 37 42-22q8-4 16 0l42 22q12 7 0 14l-42 22q-8 4-16 0L54 51q-12-7 0-14Z" fill="url(#face)"/>
+      <path d="m51 48 45 23q8 4 16 0l45-23" stroke="white"/>
+    </g>
+    <path id="star" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9" fill="#9984fa"/>
+  </defs>
+  <use href="#plate" y="47" opacity=".45"/>
+  <use href="#plate" y="24" opacity=".72"/>
+  <use href="#plate"/>
+  <path d="m93 37-14 7 14 7m22-14 14 7-14 7m-3-20-16 26" stroke="#8062ed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#star" x="34" y="75"/>
+  <use href="#star" x="161" y="19"/>
+  <use href="#star" transform="translate(174 88) scale(.68)"/>
+  <circle cx="48" cy="20" r="2.4" fill="#b2a2fd"/>
+  <circle cx="182" cy="48" r="2.6" fill="#cfc5ff"/>
+  <circle cx="60" cy="119" r="2" fill="#b9aafa"/>
+</svg>
